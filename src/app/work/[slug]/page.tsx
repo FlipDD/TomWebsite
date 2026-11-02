@@ -35,7 +35,8 @@ const projectFolders: { [key: string]: string } = {
   'mango': 'Mango Angola',
   'bbnoya': 'BB NOYAA - SITUATION CHEAP feat. Ino Casablanca',
   'fnac': 'FNAC | Mês dos Livros',
-  'humantrials': 'Human Trials'
+  'humantrials': 'Human Trials',
+  'defreitas': 'Defreitas ss26'
   
 }
 
@@ -327,6 +328,16 @@ const projects: { [key: string]: Project } = {
     ],
     videoUrl: 'https://www.youtube.com/watch?v=9z9iQa0MiwE',
   },
+   'defreitas': {
+    title: 'Defreitas ss26' ,
+    description: 'Fashion Campaign',
+    credits: [
+      { title: 'Creative and Director', people: ['Myeng Lee'] },
+      { title: 'Director of Photography', people: ['Josep Mª Espinoza'] },
+    ],
+     videoUrl: '',
+  },
+  
  
     
   
@@ -375,6 +386,7 @@ function getProjectImages(slug: string) {
     'bbnoya': 9,
     'fnac': 6,
     'humantrials': 9,
+    'defreitas': 9,
     
   };
 

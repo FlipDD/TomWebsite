@@ -10,6 +10,11 @@ const projects = [
     slug: 'bbnoya',
   },
   {
+    title: 'Defreitas ss26',
+    image: '/portfolio/defreitas.jpg',
+    slug: 'defreitas',
+  },
+  {
     title: 'Mango Angola',
     image: '/portfolio/mango.jpg',
     slug: 'mango',
