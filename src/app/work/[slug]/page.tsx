@@ -37,7 +37,7 @@ const projectFolders: { [key: string]: string } = {
   'fnac': 'FNAC | Mês dos Livros',
   'humantrials': 'Human Trials',
   'defreitas': 'Defreitas ss26',
-  'soraia_verdadi': 'Soraia - Verdadi Ta Doe',
+  'soraia_verdadi': 'Soraia - Verdadi Ta Doe'
   
 }
 
