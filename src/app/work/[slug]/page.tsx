@@ -36,7 +36,8 @@ const projectFolders: { [key: string]: string } = {
   'bbnoya': 'BB NOYAA - SITUATION CHEAP feat. Ino Casablanca',
   'fnac': 'FNAC | Mês dos Livros',
   'humantrials': 'Human Trials',
-  'defreitas': 'Defreitas ss26'
+  'defreitas': 'Defreitas ss26',
+  'soraia_verdadi': 'Soraia - Verdadi Ta Doe',
   
 }
 
@@ -337,6 +338,14 @@ const projects: { [key: string]: Project } = {
     ],
      videoUrl: '',
   },
+   'soraia_verdadi': {
+    title: 'Soraia Tavares - Verdadi Ta Doe' ,
+    description: 'Music Video',
+    credits: [
+      { title: 'Director and DoP', people: ['White Negatives'] },
+    ],
+     videoUrl: 'https://youtu.be/4mx1BEAx_tE?si=MbO3fU0SoQV3iR1K',
+
   
  
     
@@ -387,6 +396,7 @@ function getProjectImages(slug: string) {
     'fnac': 6,
     'humantrials': 9,
     'defreitas': 9,
+    'soraia_verdadi': 9,
     
   };
 

@@ -5,19 +5,24 @@ import Link from "next/link";
 
 const projects = [
   {
+    title: 'Soraia Tavares - Verdadi Ta Doe',
+    image: '/portfolio/soraia_verdad.jpg',
+    slug: 'soraia_verdadi',
+  },
+  {
     title: 'BB NOYAA - SITUATION CHEAP feat. Ino Casablanca',
     image: '/portfolio/bbnoya.jpg',
     slug: 'bbnoya',
   },
   {
-    title: 'Defreitas ss26',
-    image: '/portfolio/defreitas.jpg',
-    slug: 'defreitas',
-  },
-  {
     title: 'Mango Angola',
     image: '/portfolio/mango.jpg',
     slug: 'mango',
+  },
+  {
+    title: 'Defreitas ss26',
+    image: '/portfolio/defreitas.jpg',
+    slug: 'defreitas',
   },
   {
     title: 'FNAC | Mês dos Livros',
