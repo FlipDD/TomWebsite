@@ -345,6 +345,7 @@ const projects: { [key: string]: Project } = {
       { title: 'Director and DoP', people: ['White Negatives'] },
     ],
      videoUrl: 'https://youtu.be/4mx1BEAx_tE?si=MbO3fU0SoQV3iR1K',
+  },
 
   
  
