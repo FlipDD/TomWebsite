@@ -45,6 +45,11 @@ const projects = [
     slug: 'ricardoribeiro_mare',
   },
   {
+    title: 'Soraia Tavares - Pausa',
+    image: '/portfolio/soraia_pausa.jpg',
+    slug: 'soraia_pausa',
+  },
+  {
     title: 'Richie Campbell live in London',
     image: '/portfolio/richie_london.jpg',
     slug: 'richie_london',

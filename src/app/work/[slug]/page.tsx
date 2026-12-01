@@ -38,6 +38,7 @@ const projectFolders: { [key: string]: string } = {
   'humantrials': 'Human Trials',
   'defreitas': 'Defreitas ss26',
   'soraia_verdadi': 'Soraia - Verdadi Ta Doe',
+  'soraia_pausa': 'Soraia Tavares - Pausa',
   
 }
 
@@ -346,6 +347,14 @@ const projects: { [key: string]: Project } = {
     ],
      videoUrl: 'https://www.youtube.com/watch?v=4mx1BEAx_tE',
   },
+  'soraia_pausa': {
+    title: 'Soraia Tavares - Pausa' ,
+    description: 'Music Video',
+    credits: [
+      { title: 'Director and DoP', people: ['White Negatives'] },
+    ],
+     videoUrl: 'https://www.youtube.com/watch?v=J7cqC3l1jHY',
+  },
 
   
  
@@ -398,6 +407,7 @@ function getProjectImages(slug: string) {
     'humantrials': 9,
     'defreitas': 9,
     'soraia_verdadi': 9,
+    'soraia_pausa': 9,
     
   };
 
